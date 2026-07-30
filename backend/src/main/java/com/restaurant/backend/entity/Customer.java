@@ -34,5 +34,5 @@ public class Customer {
     // Customer có thể chưa có tài khoản nếu là khách vãng lai
     @OneToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "user_id")
-    private User user;
+    private UserAccount userAccount;
 }

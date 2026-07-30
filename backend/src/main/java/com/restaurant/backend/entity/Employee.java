@@ -37,5 +37,5 @@ public class Employee {
 //   FK đến user_id của bảng user
     @OneToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "user_id", nullable = false)
-    private User user;
+    private UserAccount userAccount;
 }

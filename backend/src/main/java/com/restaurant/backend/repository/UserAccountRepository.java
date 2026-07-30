@@ -1,9 +1,9 @@
 package com.restaurant.backend.repository;
 
-import com.restaurant.backend.entity.User;
+import com.restaurant.backend.entity.UserAccount;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 @Repository
-public interface UserRepository extends JpaRepository<User, Long> {
+public interface UserAccountRepository extends JpaRepository<UserAccount, Long> {
 }

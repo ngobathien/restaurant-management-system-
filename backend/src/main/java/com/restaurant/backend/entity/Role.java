@@ -36,7 +36,7 @@ public class Role {
 
     @JsonManagedReference
     @OneToMany(mappedBy = "role", fetch = FetchType.LAZY)
-    private List<User> users = new ArrayList<>();
+    private List<UserAccount> userAccounts = new ArrayList<>();
 
 
     /*  Sau này sẽ làm, hiện tại không commit file này nữa nhé, cho đến khi code tiếp hoặc có
