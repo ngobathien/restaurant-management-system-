@@ -34,8 +34,8 @@ public class Employee {
     @Column(name = "updated_at")
     private LocalDateTime updatedAt;
 
-//   FK đến user_id của bảng user
+    // FK đến user_account_id của bảng user_accounts
     @OneToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "user_id", nullable = false)
+    @JoinColumn(name = "user_account_id", nullable = false)
     private UserAccount userAccount;
 }

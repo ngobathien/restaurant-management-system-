@@ -32,7 +32,8 @@ public class Customer {
 
 
     // Customer có thể chưa có tài khoản nếu là khách vãng lai
+    // FK đến user_account_id của bảng user_accounts
     @OneToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "user_id")
+    @JoinColumn(name = "user_account_id")
     private UserAccount userAccount;
 }

@@ -13,12 +13,12 @@ import java.time.LocalDateTime;
 @Setter
 @NoArgsConstructor
 @Entity
-@Table(name = "users")
+@Table(name = "user_accounts")
 public class UserAccount {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "user_id")
-    private Long userId;
+    @Column(name = "user_account_id")
+    private Long userAccountId;
 
     @Column(name = "username", nullable = false, unique = true)
     private String username;
@@ -48,9 +48,9 @@ public class UserAccount {
     @JoinColumn(name = "role_id", nullable = false)
     private Role role;
 
-    @OneToOne(mappedBy = "user", fetch = FetchType.LAZY)
+    @OneToOne(mappedBy = "userAccount", fetch = FetchType.LAZY)
     private Employee employee;
 
-    @OneToOne(mappedBy = "user", fetch = FetchType.LAZY)
+    @OneToOne(mappedBy = "userAccount", fetch = FetchType.LAZY)
     private Customer customer;
 }
