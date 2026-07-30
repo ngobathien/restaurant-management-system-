@@ -37,4 +37,15 @@ public class Role {
     @JsonManagedReference
     @OneToMany(mappedBy = "role", fetch = FetchType.LAZY)
     private List<User> users = new ArrayList<>();
+
+
+    /*  Sau này sẽ làm, hiện tại không commit file này nữa nhé, cho đến khi code tiếp hoặc có
+//    chỉnh sửa */
+//    @ManyToMany
+//    @JoinTable(
+//            name = "role_permissions",
+//            joinColumns = @JoinColumn(name="role_id"),
+//            inverseJoinColumns = @JoinColumn(name="permission_id")
+//    )
+//    private Set<Permission> permissions;
 }
