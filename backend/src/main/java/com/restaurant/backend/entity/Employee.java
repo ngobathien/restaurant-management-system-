@@ -1,19 +1,19 @@
 package com.restaurant.backend.entity;
 
+import com.restaurant.backend.base.BaseEntity;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 import java.math.BigDecimal;
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 
 @Getter
 @Setter
 @NoArgsConstructor
 @Entity
 @Table(name = "employees")
-public class Employee {
+public class Employee extends BaseEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "employee_id")
@@ -27,12 +27,6 @@ public class Employee {
 
     @Column(name = "hire_date")
     private LocalDate hireDate;
-
-    @Column(name = "created_at", nullable = false)
-    private LocalDateTime createdAt;
-
-    @Column(name = "updated_at")
-    private LocalDateTime updatedAt;
 
     // FK đến user_account_id của bảng user_accounts
     @OneToOne(fetch = FetchType.LAZY)
