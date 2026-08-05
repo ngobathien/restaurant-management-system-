@@ -51,7 +51,7 @@
 
 # Spring Boot config
 
-**/application.properties
+# **/application.properties
 
 
 # Environment variables
