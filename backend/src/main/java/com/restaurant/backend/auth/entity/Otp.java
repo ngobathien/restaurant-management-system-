@@ -4,7 +4,6 @@ import com.restaurant.backend.common.entity.BaseEntity;
 import com.restaurant.backend.user.entity.UserAccount;
 import jakarta.persistence.*;
 
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @Entity
