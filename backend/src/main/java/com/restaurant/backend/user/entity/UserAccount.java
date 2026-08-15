@@ -1,6 +1,7 @@
 package com.restaurant.backend.user.entity;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.restaurant.backend.auth.entity.Otp;
 import com.restaurant.backend.common.entity.BaseEntity;
 import com.restaurant.backend.user.enums.UserStatus;
 import jakarta.persistence.*;
@@ -33,7 +34,7 @@ public class UserAccount extends BaseEntity {
 
     @Enumerated(EnumType.STRING)
     @Column(name = "user_status", nullable = false, length = 20)
-    private UserStatus userStatus = UserStatus.ACTIVE;
+    private UserStatus userStatus = UserStatus.PENDING_VERIFICATION;
 
     // FK tham chiếu đến cột role_id bảng roles
     @JsonBackReference
@@ -46,4 +47,9 @@ public class UserAccount extends BaseEntity {
 
     @OneToOne(mappedBy = "userAccount", fetch = FetchType.LAZY)
     private Customer customer;
+
+    @OneToOne(mappedBy = "userAccount", fetch = FetchType.LAZY)
+    private Otp otp;
+
+
 }
